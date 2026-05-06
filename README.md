@@ -1,0 +1,2 @@
+# -Real-Time-Insect-Detection-And-Crop-Protection-using-YOLOv8-and-OpenCV
+ Real-Time Insect Detection and Protection Recommendation using YOLOv8 and OpenCV. Detects harmful agricultural pests from live images and video streams, applies image preprocessing for improved accuracy, and provides suitable crop protection recommendations for smart farming applications.  Tech Stack: Python, YOLOv8, OpenCV, NumPy, Computer Vision
